@@ -1,4 +1,4 @@
-<!DOCTYPE HTML PUBLIC "Haydon">
+
 <HTML>
    <HEAD>
     <TITLE>MySite</TITLE>
